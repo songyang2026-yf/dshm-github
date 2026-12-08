@@ -38,6 +38,7 @@ token 不写日志、不回显。
 | `message` | ✅ | 提交信息 |
 | `branch` | | 目标分支，缺省用仓库默认分支 |
 | `create` | | 仓库不存在时自动创建（默认 false） |
+| `private` | | `create=true` 时新建仓库是否私有（默认 true；显式 `false` 才建公开仓库） |
 | `replace` | | 镜像模式：删除远端多余文件（默认 false） |
 | `dry_run` | | 只报告将新增/修改/删除的文件（默认 false） |
 
@@ -50,6 +51,7 @@ token 不写日志、不回显。
 ## 安全
 
 - 只写显式指定的仓库；默认增量提交，不会删除远端文件
+- **新建仓库默认私有**：要公开必须显式传 `private: false`，避免误把代码发到公网
 - `replace: true` 才会镜像删除，建议先 `dry_run: true` 预览
 - 单文件上限 90MB（GitHub 限制 100MB）；不支持 Git LFS
 
