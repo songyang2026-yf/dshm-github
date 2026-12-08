@@ -1,0 +1,5 @@
+# dshm-github bundle patch
+# 注册 github_push 工具：走 GitHub REST API 提交目录，不依赖 git。
+- insert:
+    - id: dshm-github
+      name: './lib/index.js'

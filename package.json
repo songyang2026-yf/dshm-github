@@ -1,0 +1,19 @@
+{
+  "name": "dshm-github",
+  "version": "0.1.0",
+  "description": "用 GitHub REST API 提交目录的 DSH 宿主侧插件（tool: github_push），无需 git 二进制",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "keywords": ["dsh", "dsh-plugin", "github", "rest-api", "harmonyos"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
